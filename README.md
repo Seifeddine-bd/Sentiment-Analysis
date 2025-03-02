@@ -24,8 +24,8 @@ This project explores **sentiment analysis** of Algerian dialect texts using **t
 ## **🚀 Installation & Usage**  
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/your-username/algerian-dialect-sentiment-analysis.git
-   cd algerian-dialect-sentiment-analysis
+   git clone https://github.com/Seifeddine-bd/sentiment_Analysis.git
+   cd sentiment_analysis_classification.ipynb
    ```
 2. Install dependencies:  
    ```bash
