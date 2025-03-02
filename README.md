@@ -25,7 +25,7 @@ This project explores **sentiment analysis** of Algerian dialect texts using **t
 1. Clone the repository:  
    ```bash
    git clone https://github.com/Seifeddine-bd/sentiment_Analysis.git
-   cd sentiment_analysis_classification.ipynb
+   cd sentiment_Analysis
    ```
 2. Install dependencies:  
    ```bash
@@ -33,7 +33,7 @@ This project explores **sentiment analysis** of Algerian dialect texts using **t
    ```
 3. Run the model training and evaluation:  
    ```bash
-   python train.py
+   python sentiment_analysis_classification.ipynb
    ```
 
 ## **📚 Dataset**  
